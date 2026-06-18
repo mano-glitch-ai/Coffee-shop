@@ -1,0 +1,6 @@
+{
+  "name": "Brew Haven",
+  "description": "A fully static, beautifully crafted coffee shop website utilizing a warm, rich espresso and cream palette, elegant typography, and responsive modern layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Brew Haven | Artisanal Coffee Shop</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"/>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a1d15",
+                        "tertiary-fixed": "#3d2b1f",
+                        "on-tertiary-container": "#c49b66",
+                        "on-primary-fixed-variant": "#c49b66",
+                        "surface": "#1a0f0a",
+                        "surface-container-low": "#21140e",
+                        "tertiary-fixed-dim": "#3d2b1f",
+                        "on-primary-container": "#c49b66",
+                        "error": "#ba1a1a",
+                        "on-background": "#f2e8cf",
+                        "primary-fixed": "#c49b66",
+                        "on-primary-fixed": "#1a0f0a",
+                        "on-tertiary": "#1a0f0a",
+                        "on-surface": "#f2e8cf",
+                        "outline-variant": "#3d2b1f",
+                        "primary": "#c49b66",
+                        "error-container": "#ba1a1a",
+                        "on-tertiary-fixed": "#c49b66",
+                        "on-secondary-fixed-variant": "#a89c8a",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#a89c8a",
+                        "on-primary": "#1a0f0a",
+                        "tertiary-container": "#2a1d15",
+                        "on-secondary-fixed": "#f2e8cf",
+                        "on-surface-variant": "#a89c8a",
+                        "surface-variant": "#21140e",
+                        "inverse-on-surface": "#1a0f0a",
+                        "on-secondary": "#1a0f0a",
+                        "surface-container-lowest": "#120a06",
+                        "surface-container": "#1a0f0a",
+                        "surface-dim": "#120a06",
+                        "primary-container": "#2a1d15",
+                        "inverse-surface": "#f2e8cf",
+                        "secondary-fixed": "#2a1d15",
+                        "inverse-primary": "#1a0f0a",
+                        "tertiary": "#c49b66",
+                        "outline": "#3d2b1f",
+                        "on-tertiary-fixed-variant": "#c49b66",
+                        "surface-container-highest": "#21140e",
+                        "secondary-fixed-dim": "#21140e",
+                        "surface-tint": "#c49b66",
+                        "secondary": "#a89c8a",
+                        "secondary-container": "#21140e",
+                        "surface-bright": "#21140e",
+                        "primary-fixed-dim": "#c49b66",
+                        "background": "#1a0f0a",
+                        "on-error-container": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "stack-lg": "48px",
+                        "container-max": "1280px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["\"Source Serif 4\""],
+                        "headline-xl": ["\"Source Serif 4\""],
+                        "headline-md": ["\"Source Serif 4\""],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["\"Source Serif 4\""],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "51px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .espresso-shadow {
+            box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.6);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-container-high/90 backdrop-blur-md shadow-sm border-b border-outline-variant/10">
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full max-w-container-max mx-auto">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <span class="material-symbols-outlined text-primary dark:text-primary-fixed group-hover:rotate-12 transition-transform duration-300">local_cafe</span>
+                <span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Brew Haven</span>
+            </a>
+            
+            <!-- Navigation Links (Pure CSS desktop navigation) -->
+            <nav class="hidden md:flex gap-6 items-center">
+                <a href="#" class="text-on-surface-variant hover:text-primary transition-colors font-label-md">Home</a>
+                <a href="#menu" class="text-on-surface-variant hover:text-primary transition-colors font-label-md">Featured</a>
+                <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors font-label-md">Our Story</a>
+                <a href="#reviews" class="text-on-surface-variant hover:text-primary transition-colors font-label-md">Voices</a>
+                <a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors font-label-md">Visit Us</a>
+            </nav>
+
+            <!-- Decorative Menu Icon (for mobile and consistent aesthetics) -->
+            <a href="#menu" class="md:hidden hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+                <span class="material-symbols-outlined text-on-surface-variant dark:text-outline-variant">menu</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="relative h-[85vh] flex items-end pb-stack-lg overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover brightness-75 hover:scale-105 transition-transform duration-[10s] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTrn7o_lhZYwJymjdfy3wvDdk-b9v335f2T5NxDyW3z9RNKESB4-khHXx8EWA7_-dFCnjzdPpiALYsmrPgXUNjWvZAlgFdh69WgL_VZm1oZuXrCtNuHxsUSeD5y8bMwNqPxfUKUKmnyjH9oqM7ueE2--dATdbxfl41X6mReKW-dTnTByZCsYJ3YFdAeK5dwyN128Irk6evlYMkKrXLQE95R4WkjLhuxV8iDlQbQpv6qN8o3qteEwqAdRQjqB-0A9Wtlt-hEXdBEMs" alt="Warm hand poured coffee with steam raising at Brew Haven"/>
+            </div>
+            <div class="relative z-10 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+                <div class="max-w-xl">
+                    <h1 class="font-headline-xl text-headline-xl text-white mb-stack-sm leading-tight">
+                        Your Daily Dose of Comfort
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-white/90 mb-stack-md max-w-md leading-relaxed">
+                        Sourced responsibly, roasted locally. Experience the warmth of hand-poured coffee in our digital hearth.
+                    </p>
+                    <a href="#menu" class="inline-block bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container transition-all hover:scale-105 active:scale-95 duration-200 espresso-shadow text-center">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Preview: Featured Brews -->
+        <section id="menu" class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto scroll-mt-20">
+            <div class="flex flex-col items-center mb-stack-md text-center">
+                <h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-2">Featured Brews</h2>
+                <div class="w-16 h-1 bg-tertiary-fixed rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                <!-- Espresso Card -->
+                <div class="bg-secondary-container rounded-xl overflow-hidden espresso-shadow group hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                    <div class="aspect-square relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYKSg3-LXUqD0ybHW5S9wlEtx9qWplAIlnY2hksCzU94dMjVbUTYGlYygSNansAf7rIQuDt0PREtTNjZEPDrKAtwelWlmy0pN_XOHYhAvlN3i4ptk4nfBiADRkbcbHlhgfQjDEbUagksGiDQ38hoCIhWwwNR7umUAzovxEnG8I1joX7lViUgkb2a2ud2in3B4zCKxVsmqFZVbY321bJe4JZw4MSGztGb4FO7uyWNzQrfvaVVnUzzTE_bWknokHYdXaPPl_OsrJsz4" alt="Espresso Coffee Shot"/>
+                    </div>
+                    <div class="p-stack-sm flex flex-col flex-grow text-center">
+                        <h3 class="font-headline-md text-headline-md text-primary mt-2">Espresso</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm flex-grow">Bold &amp; Rich</p>
+                        <div class="flex justify-between items-center mt-auto px-2 pb-2">
+                            <span class="font-label-md text-label-md text-primary text-lg">$3.50</span>
+                            <button class="bg-primary text-on-primary p-2 rounded-full hover:bg-primary-container active:scale-90 transition-all espresso-shadow" aria-label="Add Espresso to order">
+                                <span class="material-symbols-outlined text-[20px] block">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vanilla Latte Card -->
+                <div class="bg-secondary-container rounded-xl overflow-hidden espresso-shadow group hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                    <div class="aspect-square relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV8E0L2-zhBv-9o1OzarVQYkMi4safFKrBKbNqy77YPoLWUjQWzbZ-o1D_RpwBiU4csox6k5xsia_YfttAQVjLsvPtwOtHLvx1u5KepXFYaCNp_Pvvm5xXFjjEiPU8Y_TzYO2zfGH98raaeGGvdaTpfeWnCeHShMdNfqiVP3hD28cMlHFhxz-UZxHVMqJHkCy2-c8uBZzJgdiq5frMIaMjQrqO7O9kFS5jViEcEbWwus0ZMSUj5eVCOwGZU2uux3zw_cVgufGUdPM" alt="Vanilla Latte Coffee"/>
+                    </div>
+                    <div class="p-stack-sm flex flex-col flex-grow text-center">
+                        <h3 class="font-headline-md text-headline-md text-primary mt-2">Vanilla Latte</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm flex-grow">Creamy Sweetness</p>
+                        <div class="flex justify-between items-center mt-auto px-2 pb-2">
+                            <span class="font-label-md text-label-md text-primary text-lg">$4.75</span>
+                            <button class="bg-primary text-on-primary p-2 rounded-full hover:bg-primary-container active:scale-90 transition-all espresso-shadow" aria-label="Add Vanilla Latte to order">
+                                <span class="material-symbols-outlined text-[20px] block">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cold Brew Card -->
+                <div class="bg-secondary-container rounded-xl overflow-hidden espresso-shadow group hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                    <div class="aspect-square relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrlWdB7tqLMaPMEnNPRxnsDvrDYG-uB_L9n10j0wsxZKdity9iQldkWHwsCpUgsCgdTLKjReSonY4_eSBPd0d2AlTQEw4RnC6MwrF5XuKyo1ovwqEzrzsV2V573R6DI1GdD4vqlsjz7n5xAvOAw0qZNIEncu2psKtT8sVwU2nuExTOzkZ0-LTcYU1HUFXG5qX0zA62CsmSk1YNh9Ksdp38bMNt-tZvTa-MxaZl8VucuzswLHwA9EHfMmdxkUnL13Sir6sSSmPgAUg" alt="Cold Brew Coffee"/>
+                    </div>
+                    <div class="p-stack-sm flex flex-col flex-grow text-center">
+                        <h3 class="font-headline-md text-headline-md text-primary mt-2">Cold Brew</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm flex-grow">Smooth &amp; Refreshing</p>
+                        <div class="flex justify-between items-center mt-auto px-2 pb-2">
+                            <span class="font-label-md text-label-md text-primary text-lg">$4.25</span>
+                            <button class="bg-primary text-on-primary p-2 rounded-full hover:bg-primary-container active:scale-90 transition-all espresso-shadow" aria-label="Add Cold Brew to order">
+                                <span class="material-symbols-outlined text-[20px] block">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avocado Toast Card -->
+                <div class="bg-secondary-container rounded-xl overflow-hidden espresso-shadow group hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                    <div class="aspect-square relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO6GYrCsJYDE-vNOQHhK8okm3PINh7_6W03vgUttDQt8T_rHgBmCfxsai2whd6f60LnK0lIPfsuxCrxSVdYf4VJiNsDff3hQHUslmUgS5ORtAtRvlCbDKYyu4dKyEqG9IU9y5w-guIdeOC5y-Vzw-JvP5qOR2YJSOjTFjIKWmMmQjp_L560vui-fVRVuu3dygtmptARsy1Vp7_qgmfYTEX2zTECOJmwahRnuMbKGi-gFchihBo1ZqtUX9KRwVyt29q8qELmeVzWIo" alt="Artisanal Avocado Toast"/>
+                    </div>
+                    <div class="p-stack-sm flex flex-col flex-grow text-center">
+                        <h3 class="font-headline-md text-headline-md text-primary mt-2">Avocado Toast</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm flex-grow">Fresh &amp; Light</p>
+                        <div class="flex justify-between items-center mt-auto px-2 pb-2">
+                            <span class="font-label-md text-label-md text-primary text-lg">$9.00</span>
+                            <button class="bg-primary text-on-primary p-2 rounded-full hover:bg-primary-container active:scale-90 transition-all espresso-shadow" aria-label="Add Avocado Toast to order">
+                                <span class="material-symbols-outlined text-[20px] block">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section id="about" class="py-stack-lg bg-surface-container-low relative overflow-hidden scroll-mt-20">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row gap-stack-lg items-center">
+                <div class="flex-1 space-y-stack-sm">
+                    <span class="font-label-md text-label-md text-on-primary-container tracking-widest uppercase">The Craft</span>
+                    <h2 class="font-headline-lg text-headline-lg text-primary">Our Story</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Brew Haven was born from a simple obsession: the perfect cup. We believe that coffee is more than just caffeine; it's a ritual that centers the soul. Every bean we serve is sourced from sustainable farms and roasted in small batches to preserve the complex profiles of each origin.
+                    </p>
+                    <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Our space is designed to be your third home—a place where the aroma of fresh espresso and the warmth of a community meet.
+                    </p>
+                    <div class="pt-4">
+                        <a class="inline-flex items-center gap-2 text-primary font-label-md border-b-2 border-primary pb-1 hover:gap-4 hover:text-primary-container hover:border-primary-container transition-all duration-300" href="#">
+                            Learn more about our heritage
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 w-full relative">
+                    <div class="rounded-2xl overflow-hidden espresso-shadow rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <img class="w-full h-auto object-cover aspect-[4/3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRjWvrwbeC-PFSntk-jgu62DNqvJ2NMUINjX-c8apAvt0AJzftf3dfaejhWWpBk9-bmHxgwDw7DMSP5Cmcm9PfZZJho8IFM76AcANvPFb3Ok_eYUWbYJeBjeQP7vGtWrZnfh1az7Luw5mM1Acm9OV7siOfMdGt7cb5tb0XSSFUNordoIBCCKBO0KfrcLL-4QeRxBqk5jL8X1uyVmwhYVNWGcJmLn0opwThIcUoGwmLL7euuThF1ZY86PTx9K05MRPigk7iHMpZt00" alt="Brew Haven warm coffee shop boutique interior atmosphere"/>
+                    </div>
+                    <!-- Decorative element -->
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-tertiary-fixed rounded-full -z-10 opacity-30"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Slider (Responsive Layout with Snap/Swipe behavior) -->
+        <section id="reviews" class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden scroll-mt-20">
+            <div class="text-center mb-stack-md">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-2">Voices of Haven</h2>
+                <p class="font-body-md text-on-surface-variant text-base">What our coffee family says</p>
+            </div>
+            
+            <div class="flex overflow-x-auto no-scrollbar gap-gutter snap-x snap-mandatory pb-4" id="testimonial-slider">
+                <!-- Testimonial 1 -->
+                <div class="flex-shrink-0 w-full md:w-[450px] bg-secondary-container p-stack-md rounded-2xl espresso-shadow snap-center flex flex-col gap-4 border border-outline-variant/10">
+                    <div class="flex gap-1 text-on-primary-container">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="italic text-on-surface-variant font-body-lg">"The Cold Brew here is genuinely the smoothest I've ever had. It's my daily morning ritual and the atmosphere is just so calming."</p>
+                    <div class="mt-auto pt-4 border-t border-outline-variant/20">
+                        <span class="font-label-md text-primary font-bold">Sarah Jenkins</span>
+                        <span class="block text-[12px] text-outline">Local Artist</span>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="flex-shrink-0 w-full md:w-[450px] bg-secondary-container p-stack-md rounded-2xl espresso-shadow snap-center flex flex-col gap-4 border border-outline-variant/10">
+                    <div class="flex gap-1 text-on-primary-container">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="italic text-on-surface-variant font-body-lg">"Brew Haven is the perfect spot for deep work. The coffee is artisanal level and the staff treat you like a regular from day one."</p>
+                    <div class="mt-auto pt-4 border-t border-outline-variant/20">
+                        <span class="font-label-md text-primary font-bold">Marcus Thorne</span>
+                        <span class="block text-[12px] text-outline">Digital Nomad</span>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="flex-shrink-0 w-full md:w-[450px] bg-secondary-container p-stack-md rounded-2xl espresso-shadow snap-center flex flex-col gap-4 border border-outline-variant/10">
+                    <div class="flex gap-1 text-on-primary-container">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="italic text-on-surface-variant font-body-lg">"The best vanilla latte in town. The house-made syrup makes such a difference. A true neighborhood gem!"</p>
+                    <div class="mt-auto pt-4 border-t border-outline-variant/20">
+                        <span class="font-label-md text-primary font-bold">Elena Rodriguez</span>
+                        <span class="block text-[12px] text-outline">Food Photographer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Hours -->
+        <section id="contact" class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-outline-variant/20 scroll-mt-20">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md text-center md:text-left">
+                <div class="space-y-2 p-4 rounded-xl hover:bg-surface-container-low transition-colors duration-300">
+                    <span class="material-symbols-outlined text-primary text-3xl mb-2 block">location_on</span>
+                    <h4 class="font-label-md text-primary font-bold uppercase tracking-wider">Visit Us</h4>
+                    <p class="text-on-surface-variant font-medium">123 Espresso Lane<br/>Coffee District, CA 90210</p>
+                </div>
+                <div class="space-y-2 p-4 rounded-xl hover:bg-surface-container-low transition-colors duration-300">
+                    <span class="material-symbols-outlined text-primary text-3xl mb-2 block">schedule</span>
+                    <h4 class="font-label-md text-primary font-bold uppercase tracking-wider">Hours</h4>
+                    <p class="font-bold text-on-surface text-lg">Open Daily 7am - 7pm</p>
+                    <p class="text-on-surface-variant text-[14px]">Fresh roasts every morning</p>
+                </div>
+                <div class="space-y-2 p-4 rounded-xl hover:bg-surface-container-low transition-colors duration-300">
+                    <span class="material-symbols-outlined text-primary text-3xl mb-2 block">call</span>
+                    <h4 class="font-label-md text-primary font-bold uppercase tracking-wider">Connect</h4>
+                    <p class="text-on-surface-variant font-medium">(555) 123-4567</p>
+                    <p class="text-on-surface-variant font-medium">hello@brewhaven.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container dark:bg-surface-container-lowest w-full rounded-t-xl mt-stack-lg">
+        <div class="flex flex-col gap-stack-md px-margin-mobile md:px-margin-desktop py-stack-lg w-full max-w-container-max mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-stack-sm text-center md:text-left">
+                <span class="font-headline-sm text-headline-md font-semibold text-primary dark:text-primary-fixed mb-4 md:mb-0">Brew Haven</span>
+                <nav class="flex flex-wrap justify-center gap-6">
+                    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:opacity-70 font-body-md" href="#">Contact Us</a>
+                    <a class="text-primary dark:text-primary-fixed font-semibold underline underline-offset-4 hover:text-primary dark:hover:text-primary-fixed transition-colors active:opacity-70 font-body-md" href="#about">Our Story</a>
+                    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:opacity-70 font-body-md" href="#">Privacy Policy</a>
+                    <a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:opacity-70 font-body-md" href="#">Sustainability</a>
+                </nav>
+            </div>
+            <div class="pt-stack-sm border-t border-outline-variant/20 text-center">
+                <p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant">© 2026 Brew Haven Artisanal Coffee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
